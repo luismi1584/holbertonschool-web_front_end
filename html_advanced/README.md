@@ -17,3 +17,5 @@ through the development of the Techium website.
 - Task 1: Structure your webpage.
 
 - Task 2: Add metadata, title, description and favicons.
+
+- Task 3: Create semantic header, main and footer elements.
