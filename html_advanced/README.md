@@ -21,3 +21,5 @@ through the development of the Techium website.
 - Task 3: Create semantic header, main and footer elements.
 
 - Task 4: Create an article page with a semantic aside element.
+
+- Task 5: Organize the homepage into seven semantic sections.
