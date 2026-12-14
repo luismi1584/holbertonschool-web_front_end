@@ -15,3 +15,5 @@ through the development of the Techium website.
 - Task 0: Create your first webpage.
 
 - Task 1: Structure your webpage.
+
+- Task 2: Add metadata, title, description and favicons.
