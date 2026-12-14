@@ -31,3 +31,5 @@ through the development of the Techium website.
 - Task 8: Add the primary level 1 heading to the homepage.
 
 - Task 9: Add level 2 headings to all seven homepage sections.
+
+- Task 10: Add level 3 headings for services, works, about us and latest news.
