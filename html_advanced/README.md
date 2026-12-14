@@ -25,3 +25,5 @@ through the development of the Techium website.
 - Task 5: Organize the homepage into seven semantic sections.
 
 - Task 6: Add work, news and testimonial articles.
+
+- Task 7: Add a semantic navigation element inside the header.
