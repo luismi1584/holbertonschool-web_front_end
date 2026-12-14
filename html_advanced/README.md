@@ -27,3 +27,5 @@ through the development of the Techium website.
 - Task 6: Add work, news and testimonial articles.
 
 - Task 7: Add a semantic navigation element inside the header.
+
+- Task 8: Add the primary level 1 heading to the homepage.
