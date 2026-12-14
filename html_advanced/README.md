@@ -29,3 +29,5 @@ through the development of the Techium website.
 - Task 7: Add a semantic navigation element inside the header.
 
 - Task 8: Add the primary level 1 heading to the homepage.
+
+- Task 9: Add level 2 headings to all seven homepage sections.
