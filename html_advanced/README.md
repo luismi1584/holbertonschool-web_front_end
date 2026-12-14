@@ -1,0 +1,15 @@
+# Advanced HTML
+
+This project introduces HTML5 and semantic webpage structure
+through the development of the Techium website.
+
+## Learning Objectives
+
+- Create valid HTML5 documents.
+- Understand semantic HTML elements.
+- Organize webpage content.
+- Integrate images, tables, audio, video and external content.
+
+## Tasks
+
+- Task 0: Create your first webpage.
