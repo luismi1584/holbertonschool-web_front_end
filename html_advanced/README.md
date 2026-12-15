@@ -85,3 +85,5 @@ through the development of the Techium website.
 - Task 35: Replace the text logo with a PNG image and add the logo to the footer.
 
 - Task 36: Add portfolio, company, news and testimonial images to the homepage.
+
+- Task 37: Create the final homepage and replace footer social media text links with inline SVG icons.
