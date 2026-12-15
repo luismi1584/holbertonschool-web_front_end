@@ -35,3 +35,5 @@ through the development of the Techium website.
 - Task 10: Add level 3 headings for services, works, about us and latest news.
 
 - Task 11: Create a styleguide demonstrating all six HTML heading levels.
+
+- Task 12: Add descriptive paragraphs, article categories and section subtitles.
