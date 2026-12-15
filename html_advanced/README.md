@@ -69,3 +69,5 @@ through the development of the Techium website.
 - Task 27: Separate footer content with a horizontal rule and copyright paragraph.
 
 - Task 28: Add a horizontal rule example to the styleguide.
+
+- Task 29: Add client testimonials using blockquote and cite elements.
