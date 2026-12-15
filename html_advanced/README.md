@@ -79,3 +79,5 @@ through the development of the Techium website.
 - Task 32: Add typography examples using address, pre, code and mark elements.
 
 - Task 33: Add an accessible Star Wars trilogy table with column and row headers.
+
+- Task 34: Add interactive details and summary elements with default and open states.
