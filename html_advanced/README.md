@@ -43,3 +43,5 @@ through the development of the Techium website.
 - Task 14: Add the Techium brand name using a span element.
 
 - Task 15: Wrap header, section and footer contents using div containers.
+
+- Task 16: Structure sections with semantic headers and content containers.
