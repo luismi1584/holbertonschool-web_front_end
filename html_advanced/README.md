@@ -67,3 +67,5 @@ through the development of the Techium website.
 - Task 26: Extend the styleguide with unordered, ordered and definition list examples.
 
 - Task 27: Separate footer content with a horizontal rule and copyright paragraph.
+
+- Task 28: Add a horizontal rule example to the styleguide.
