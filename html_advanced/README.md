@@ -75,3 +75,5 @@ through the development of the Techium website.
 - Task 30: Add inline and block quotation examples to the styleguide.
 
 - Task 31: Add a semantic footer address and latest news author names.
+
+- Task 32: Add typography examples using address, pre, code and mark elements.
