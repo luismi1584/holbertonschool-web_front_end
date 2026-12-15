@@ -55,3 +55,5 @@ through the development of the Techium website.
 - Task 20: Add seven navigation links to the Techium homepage.
 
 - Task 21: Add Facebook, Twitter and Instagram links to the footer.
+
+- Task 22: Add call-to-action links to Hero, About Us and Contact sections.
