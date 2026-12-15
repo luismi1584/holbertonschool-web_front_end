@@ -47,3 +47,5 @@ through the development of the Techium website.
 - Task 16: Structure sections with semantic headers and content containers.
 
 - Task 17: Add HTML comments identifying major page components and sections.
+
+- Task 18: Link the Techium logo to the website root.
