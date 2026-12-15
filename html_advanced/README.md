@@ -39,3 +39,5 @@ through the development of the Techium website.
 - Task 12: Add descriptive paragraphs, article categories and section subtitles.
 
 - Task 13: Extend the styleguide with paragraphs and subtitles.
+
+- Task 14: Add the Techium brand name using a span element.
