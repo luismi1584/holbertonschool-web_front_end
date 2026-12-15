@@ -45,3 +45,5 @@ through the development of the Techium website.
 - Task 15: Wrap header, section and footer contents using div containers.
 
 - Task 16: Structure sections with semantic headers and content containers.
+
+- Task 17: Add HTML comments identifying major page components and sections.
