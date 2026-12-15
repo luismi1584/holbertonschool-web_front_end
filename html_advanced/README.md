@@ -41,3 +41,5 @@ through the development of the Techium website.
 - Task 13: Extend the styleguide with paragraphs and subtitles.
 
 - Task 14: Add the Techium brand name using a span element.
+
+- Task 15: Wrap header, section and footer contents using div containers.
