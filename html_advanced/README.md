@@ -49,3 +49,5 @@ through the development of the Techium website.
 - Task 17: Add HTML comments identifying major page components and sections.
 
 - Task 18: Link the Techium logo to the website root.
+
+- Task 19: Create About, Latest news and Contact pages with individual document titles.
