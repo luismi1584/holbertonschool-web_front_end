@@ -77,3 +77,5 @@ through the development of the Techium website.
 - Task 31: Add a semantic footer address and latest news author names.
 
 - Task 32: Add typography examples using address, pre, code and mark elements.
+
+- Task 33: Add an accessible Star Wars trilogy table with column and row headers.
