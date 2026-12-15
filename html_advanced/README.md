@@ -63,3 +63,5 @@ through the development of the Techium website.
 - Task 24: Organize navigation and social media links into unordered lists.
 
 - Task 25: Add a secondary navigation menu containing legal policy links.
+
+- Task 26: Extend the styleguide with unordered, ordered and definition list examples.
