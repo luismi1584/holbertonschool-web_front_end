@@ -61,3 +61,5 @@ through the development of the Techium website.
 - Task 23: Add hyperlinks to Services, Works and Latest news headings.
 
 - Task 24: Organize navigation and social media links into unordered lists.
+
+- Task 25: Add a secondary navigation menu containing legal policy links.
