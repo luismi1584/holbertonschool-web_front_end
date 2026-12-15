@@ -59,3 +59,5 @@ through the development of the Techium website.
 - Task 22: Add call-to-action links to Hero, About Us and Contact sections.
 
 - Task 23: Add hyperlinks to Services, Works and Latest news headings.
+
+- Task 24: Organize navigation and social media links into unordered lists.
