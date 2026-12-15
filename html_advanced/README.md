@@ -81,3 +81,5 @@ through the development of the Techium website.
 - Task 33: Add an accessible Star Wars trilogy table with column and row headers.
 
 - Task 34: Add interactive details and summary elements with default and open states.
+
+- Task 35: Replace the text logo with a PNG image and add the logo to the footer.
