@@ -83,3 +83,5 @@ through the development of the Techium website.
 - Task 34: Add interactive details and summary elements with default and open states.
 
 - Task 35: Replace the text logo with a PNG image and add the logo to the footer.
+
+- Task 36: Add portfolio, company, news and testimonial images to the homepage.
