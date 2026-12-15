@@ -53,3 +53,5 @@ through the development of the Techium website.
 - Task 19: Create About, Latest news and Contact pages with individual document titles.
 
 - Task 20: Add seven navigation links to the Techium homepage.
+
+- Task 21: Add Facebook, Twitter and Instagram links to the footer.
