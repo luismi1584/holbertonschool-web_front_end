@@ -73,3 +73,5 @@ through the development of the Techium website.
 - Task 29: Add client testimonials using blockquote and cite elements.
 
 - Task 30: Add inline and block quotation examples to the styleguide.
+
+- Task 31: Add a semantic footer address and latest news author names.
