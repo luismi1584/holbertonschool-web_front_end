@@ -71,3 +71,5 @@ through the development of the Techium website.
 - Task 28: Add a horizontal rule example to the styleguide.
 
 - Task 29: Add client testimonials using blockquote and cite elements.
+
+- Task 30: Add inline and block quotation examples to the styleguide.
