@@ -37,3 +37,5 @@ through the development of the Techium website.
 - Task 11: Create a styleguide demonstrating all six HTML heading levels.
 
 - Task 12: Add descriptive paragraphs, article categories and section subtitles.
+
+- Task 13: Extend the styleguide with paragraphs and subtitles.
