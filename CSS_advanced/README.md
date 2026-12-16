@@ -20,6 +20,7 @@ the development and styling of the Techium website.
 | --- | --- |
 | 0 | Collect and organize images for the Techium website |
 | 1 | Enable smooth scrolling on the HTML element |
+| 2 | Define foreground colors and hide selected elements |
 
 ## Project assets
 
