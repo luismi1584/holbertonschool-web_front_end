@@ -23,6 +23,7 @@ the development and styling of the Techium website.
 | 2 | Define foreground colors and hide selected elements |
 | 3 | Define and reuse CSS custom properties |
 | 4 | Define reusable font-family custom properties |
+| 5 | Define reusable font-size custom properties |
 
 ## Project assets
 
