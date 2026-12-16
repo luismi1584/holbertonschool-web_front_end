@@ -22,6 +22,7 @@ the development and styling of the Techium website.
 | 1 | Enable smooth scrolling on the HTML element |
 | 2 | Define foreground colors and hide selected elements |
 | 3 | Define and reuse CSS custom properties |
+| 4 | Define reusable font-family custom properties |
 
 ## Project assets
 
