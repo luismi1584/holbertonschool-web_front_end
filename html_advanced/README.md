@@ -89,3 +89,5 @@ through the development of the Techium website.
 - Task 37: Create the final homepage and replace footer social media text links with inline SVG icons.
 
 - Task 38: Add an HTML5 video player with controls, looping, poster image and fallback text.
+
+- Task 39: Add an HTML5 audio player with playback controls and fallback text.
