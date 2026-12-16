@@ -91,3 +91,5 @@ through the development of the Techium website.
 - Task 38: Add an HTML5 video player with controls, looping, poster image and fallback text.
 
 - Task 39: Add an HTML5 audio player with playback controls and fallback text.
+
+- Task 40: Embed external YouTube content using an iframe and finalize the HTML styleguide.
