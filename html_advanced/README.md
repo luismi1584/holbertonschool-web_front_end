@@ -87,3 +87,5 @@ through the development of the Techium website.
 - Task 36: Add portfolio, company, news and testimonial images to the homepage.
 
 - Task 37: Create the final homepage and replace footer social media text links with inline SVG icons.
+
+- Task 38: Add an HTML5 video player with controls, looping, poster image and fallback text.
