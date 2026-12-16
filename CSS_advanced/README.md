@@ -19,6 +19,7 @@ the development and styling of the Techium website.
 | Task | Description |
 | --- | --- |
 | 0 | Collect and organize images for the Techium website |
+| 1 | Enable smooth scrolling on the HTML element |
 
 ## Project assets
 
