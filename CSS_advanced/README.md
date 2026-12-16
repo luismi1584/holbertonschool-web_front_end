@@ -1,0 +1,26 @@
+# Advanced CSS
+
+This project introduces advanced CSS concepts through
+the development and styling of the Techium website.
+
+## Learning topics
+
+- CSS selectors, properties, and values
+- CSS variables and specificity
+- CSS reset and browser compatibility
+- Float-based grid systems
+- Pseudo-classes and pseudo-elements
+- Background gradients
+- CSS animations and transformations
+- Vendor prefixes
+
+## Tasks
+
+| Task | Description |
+| --- | --- |
+| 0 | Collect and organize images for the Techium website |
+
+## Project assets
+
+The images directory contains photographs, logos,
+and the favicon used throughout the project.
