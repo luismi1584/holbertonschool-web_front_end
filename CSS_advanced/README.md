@@ -29,6 +29,7 @@ the development and styling of the Techium website.
 | 8 | Define reusable line-height custom properties |
 | 9 | Remove default anchor text decorations |
 | 10 | Center section headers using a custom property |
+| 11 | Define section tagline typography and text transformation |
 
 ## Project assets
 
