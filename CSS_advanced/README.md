@@ -33,6 +33,7 @@ the development and styling of the Techium website.
 | 12 | Define section title typography, margins and color |
 | 13 | Style hyperlink states using CSS pseudo-classes |
 | 14 | Integrate Normalize.css for browser consistency |
+| 15 | Add universal border-box sizing for consistent layouts |
 
 ## Project assets
 
