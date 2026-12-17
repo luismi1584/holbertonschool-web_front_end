@@ -35,6 +35,7 @@ the development and styling of the Techium website.
 | 14 | Integrate Normalize.css for browser consistency |
 | 15 | Add universal border-box sizing for consistent layouts |
 | 16 | Style a fixed-width horizontally centered container |
+| 17 | Define reusable padding and alignment for sections and footer |
 
 ## Project assets
 
