@@ -36,6 +36,7 @@ the development and styling of the Techium website.
 | 15 | Add universal border-box sizing for consistent layouts |
 | 16 | Style a fixed-width horizontally centered container |
 | 17 | Define reusable padding and alignment for sections and footer |
+| 18 | Customize navbar layout typography spacing and hover effects |
 
 ## Project assets
 
