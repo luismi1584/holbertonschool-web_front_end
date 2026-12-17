@@ -48,6 +48,7 @@ the development and styling of the Techium website.
 | 27 | Style hero background dimensions title spacing and inner padding |
 | 28 | Fix header spacing and logo positioning using CSS custom properties |
 | 29 | Style navigation hover indicators using CSS pseudo-elements |
+| 30 | Style portfolio cards with image cropping overlays and hover effects |
 
 ## Project assets
 
