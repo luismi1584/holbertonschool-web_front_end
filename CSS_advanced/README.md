@@ -42,6 +42,7 @@ the development and styling of the Techium website.
 | 21 | Refactor grid columns using a shared attribute selector |
 | 22 | Implement dark section themes using scoped CSS custom properties |
 | 23 | Fix dark theme footer address and social media icon styling |
+| 24 | Style service cards with backgrounds and interactive hover states |
 
 ## Project assets
 
