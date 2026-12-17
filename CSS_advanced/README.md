@@ -26,6 +26,7 @@ the development and styling of the Techium website.
 | 5 | Define reusable font-size custom properties |
 | 6 | Define reusable font-weight custom properties |
 | 7 | Integrate Open Sans and Raleway font stacks |
+| 8 | Define reusable line-height custom properties |
 
 ## Project assets
 
