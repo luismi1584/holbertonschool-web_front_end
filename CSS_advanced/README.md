@@ -43,6 +43,7 @@ the development and styling of the Techium website.
 | 22 | Implement dark section themes using scoped CSS custom properties |
 | 23 | Fix dark theme footer address and social media icon styling |
 | 24 | Style service cards with backgrounds and interactive hover states |
+| 25 | Define reusable button borders padding hover states and dark theme colors |
 
 ## Project assets
 
