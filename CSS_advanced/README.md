@@ -45,6 +45,7 @@ the development and styling of the Techium website.
 | 24 | Style service cards with backgrounds and interactive hover states |
 | 25 | Define reusable button borders padding hover states and dark theme colors |
 | 26 | Style testimonial cards with circular avatars and customer citations |
+| 27 | Style hero background dimensions title spacing and inner padding |
 
 ## Project assets
 
