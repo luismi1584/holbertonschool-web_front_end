@@ -41,6 +41,7 @@ the development and styling of the Techium website.
 | 20 | Clear floated grid columns using a clearfix pseudo-element |
 | 21 | Refactor grid columns using a shared attribute selector |
 | 22 | Implement dark section themes using scoped CSS custom properties |
+| 23 | Fix dark theme footer address and social media icon styling |
 
 ## Project assets
 
