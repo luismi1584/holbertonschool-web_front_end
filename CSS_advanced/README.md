@@ -40,6 +40,7 @@ the development and styling of the Techium website.
 | 19 | Implement float-based grid columns and footer styling |
 | 20 | Clear floated grid columns using a clearfix pseudo-element |
 | 21 | Refactor grid columns using a shared attribute selector |
+| 22 | Implement dark section themes using scoped CSS custom properties |
 
 ## Project assets
 
