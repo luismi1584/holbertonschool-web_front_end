@@ -38,6 +38,7 @@ the development and styling of the Techium website.
 | 17 | Define reusable padding and alignment for sections and footer |
 | 18 | Customize navbar layout typography spacing and hover effects |
 | 19 | Implement float-based grid columns and footer styling |
+| 20 | Clear floated grid columns using a clearfix pseudo-element |
 
 ## Project assets
 
