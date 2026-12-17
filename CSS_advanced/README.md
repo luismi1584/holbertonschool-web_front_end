@@ -31,6 +31,7 @@ the development and styling of the Techium website.
 | 10 | Center section headers using a custom property |
 | 11 | Define section tagline typography and text transformation |
 | 12 | Define section title typography, margins and color |
+| 13 | Style hyperlink states using CSS pseudo-classes |
 
 ## Project assets
 
