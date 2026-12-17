@@ -30,6 +30,7 @@ the development and styling of the Techium website.
 | 9 | Remove default anchor text decorations |
 | 10 | Center section headers using a custom property |
 | 11 | Define section tagline typography and text transformation |
+| 12 | Define section title typography, margins and color |
 
 ## Project assets
 
