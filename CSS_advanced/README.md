@@ -50,6 +50,7 @@ the development and styling of the Techium website.
 | 29 | Style navigation hover indicators using CSS pseudo-elements |
 | 30 | Style portfolio cards with image cropping overlays and hover effects |
 | 31 | Add decorative Unicode quotation marks to testimonials |
+| 32 | Incorporate CSS transitions transformations and custom timing functions |
 
 ## Project assets
 
