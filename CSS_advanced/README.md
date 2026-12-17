@@ -24,6 +24,7 @@ the development and styling of the Techium website.
 | 3 | Define and reuse CSS custom properties |
 | 4 | Define reusable font-family custom properties |
 | 5 | Define reusable font-size custom properties |
+| 6 | Define reusable font-weight custom properties |
 
 ## Project assets
 
