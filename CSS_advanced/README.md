@@ -47,6 +47,7 @@ the development and styling of the Techium website.
 | 26 | Style testimonial cards with circular avatars and customer citations |
 | 27 | Style hero background dimensions title spacing and inner padding |
 | 28 | Fix header spacing and logo positioning using CSS custom properties |
+| 29 | Style navigation hover indicators using CSS pseudo-elements |
 
 ## Project assets
 
